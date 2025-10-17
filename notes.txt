@@ -1,0 +1,10 @@
+Hello GitHub!
+
+This is my first GitHub repository.
+
+I'm learning how to:
+- Use Git in VS Code
+- Track changes with Git
+- Push code to GitHub
+
+Let's go! 🚀
